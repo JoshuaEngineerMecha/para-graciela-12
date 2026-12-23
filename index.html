@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082d49">
+<title>Para Graciela 💙</title>
+<style>
+:root{--navy:#082d49;--blue:#0d5575;--ice:#dff7ff;--pink:#ffb8cf;--gold:#ffe6a6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:#fff;background:linear-gradient(180deg,#061d35 0%,#0b4264 52%,#0b6b83 100%);overflow-x:hidden}
+.ocean{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;opacity:.75;animation:twinkle 2.5s infinite alternate}
+.bubble{position:absolute;bottom:-40px;border:1px solid #c9f5ff88;border-radius:50%;animation:rise linear infinite}
+@keyframes twinkle{to{opacity:.2;transform:scale(.6)}}
+@keyframes rise{to{transform:translateY(-115vh);opacity:0}}
+header,main,footer{position:relative;z-index:1}
+header{text-align:center;padding:58px 20px 18px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#bdefff}
+h1{font-size:clamp(2.7rem,10vw,5.4rem);line-height:1.02;margin:14px 0 12px;color:#fff;text-shadow:0 5px 25px #001a35}
+h1 span{color:var(--pink)}
+.subtitle{font-size:1.05rem;color:#d8f5ff;max-width:540px;margin:0 auto;line-height:1.6}
+main{max-width:760px;margin:auto;padding:18px 18px 70px}
+.scene{position:relative;margin:20px auto 28px;max-width:540px;min-height:310px;display:grid;place-items:center}
+.moon{position:absolute;top:15px;right:13%;width:68px;height:68px;border-radius:50%;background:#fff2c8;box-shadow:0 0 35px #ffe6a688}
+.iceberg{position:absolute;bottom:20px;width:100%;height:115px;background:linear-gradient(145deg,#e8fbff,#9bd9ed);clip-path:polygon(0 58%,13% 45%,23% 57%,37% 10%,52% 56%,68% 25%,82% 61%,100% 42%,100% 100%,0 100%);opacity:.95}
+.penguins{position:relative;z-index:2;display:flex;align-items:end;gap:7px;margin-top:10px;filter:drop-shadow(0 12px 8px #001d35aa)}
+.penguin{width:112px;height:155px;position:relative;background:#142d42;border-radius:48% 48% 42% 42%;animation:bob 3s ease-in-out infinite}
+.penguin:nth-child(2){width:126px;height:174px;animation-delay:.5s}
+@keyframes bob{50%{transform:translateY(-9px) rotate(2deg)}}
+.belly{position:absolute;width:72%;height:70%;bottom:0;left:14%;border-radius:50% 50% 43% 43%;background:#f4fbff}
+.face{position:absolute;top:27px;left:0;width:100%;height:43px}
+.eye{position:absolute;top:10px;width:7px;height:9px;border-radius:50%;background:#10263a}
+.eye.left{left:34%}.eye.right{right:34%}
+.beak{position:absolute;top:23px;left:calc(50% - 7px);width:14px;height:10px;background:#ffb84d;clip-path:polygon(0 0,100% 0,50% 100%)}
+.scarf{position:absolute;top:56px;left:7%;width:86%;height:15px;background:#ed6f91;border-radius:10px;transform:rotate(-5deg)}
+.scarf:after{content:"";position:absolute;right:14px;top:8px;width:13px;height:34px;background:#ed6f91;border-radius:0 0 8px 8px;transform:rotate(-12deg)}
+.heart{position:absolute;z-index:4;top:22px;left:calc(50% - 13px);font-size:27px;animation:heartbeat 1.3s infinite}
+@keyframes heartbeat{50%{transform:scale(1.25)}}
+.card{background:#ffffff12;border:1px solid #c7f3ff55;backdrop-filter:blur(12px);border-radius:26px;padding:27px 24px;margin:18px 0;box-shadow:0 15px 45px #001a3533}
+.card h2{margin:0 0 12px;font-size:1.5rem;color:#ffe3ec}
+.card p{line-height:1.8;color:#e6f8ff;margin:0}
+.love-note{text-align:center}
+.love-note .big-heart{font-size:2.4rem;display:block;margin-bottom:8px}
+button{border:0;border-radius:999px;padding:15px 23px;background:linear-gradient(135deg,#ffb8cf,#ffe1e9);color:#17334a;font-weight:800;font-size:1rem;box-shadow:0 8px 24px #00182c55;cursor:pointer;transition:transform .2s}
+button:active{transform:scale(.96)}
+#surprise{display:none;margin-top:18px;color:#fff0f5;font-size:1.08rem;line-height:1.7}
+footer{text-align:center;padding:0 20px 36px;color:#c7efff;font-size:.9rem}
+.sea-line{font-size:1.5rem;letter-spacing:.3em;color:#b6eaff;margin:14px}
+@media(max-width:420px){header{padding-top:42px}.scene{min-height:275px}.penguin{transform:scale(.88);transform-origin:bottom}.penguin:nth-child(2){transform:scale(.92);transform-origin:bottom}.card{padding:23px 19px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="ocean" id="ocean"></div>
+<header>
+  <div class="eyebrow">Un pequeño universo para ti</div>
+  <h1>Para <span>Graciela</span> 💙</h1>
+  <p class="subtitle">Entre copitos de nieve, olas y pingüinitos… hay algo que quiero recordarte.</p>
+</header>
+<main>
+  <section class="scene" aria-label="Dos pingüinos abrazados sobre un iceberg">
+    <div class="moon"></div>
+    <div class="penguins">
+      <div class="penguin"><div class="belly"></div><div class="face"><i class="eye left"></i><i class="eye right"></i><i class="beak"></i></div><div class="scarf"></div></div>
+      <div class="penguin"><div class="belly"></div><div class="face"><i class="eye left"></i><i class="eye right"></i><i class="beak"></i></div><div class="scarf" style="background:#78d7e8"></div></div>
+    </div>
+    <div class="heart">💗</div>
+    <div class="iceberg"></div>
+  </section>
+
+  <section class="card love-note">
+    <span class="big-heart">💌</span>
+    <h2>Quiero que nunca lo olvides</h2>
+    <p>Graciela, te amo muchísimo. Eres alguien muy especial para mí y quería regalarte un rinconcito bonito, hecho con cariño, para que cuando lo abras recuerdes lo mucho que significas para mí.</p>
+  </section>
+
+  <section class="card">
+    <h2>Un amor entre nieve y mar 🐧🌊</h2>
+    <p>Así como el mar encuentra siempre la orilla y los pingüinos se mantienen cerquita en el frío, yo quiero seguir eligiéndote, cuidándote y compartiendo contigo muchos momentos bonitos. Que nunca nos falten motivos para sonreír, abrazarnos y crear recuerdos.</p>
+  </section>
+
+  <section class="card love-note">
+    <h2>Un regalito navideño para ti 🎄</h2>
+    <p>Esta Navidad, mi deseo es que tu corazón esté lleno de paz, alegría y muchísimo amor. Y ojalá que una parte de esa alegría venga de saber que hay alguien que te ama con todo su corazón.</p>
+    <div class="sea-line">❄️ · 🐧 · 🌊</div>
+    <button id="surpriseBtn" type="button">Tengo algo más que decirte 💖</button>
+    <div id="surprise">Si pudiera guardar un instante para siempre, elegiría uno en el que estés sonriendo. Gracias por existir, Graciela. <strong>Te amo muchísimo. ❤️</strong></div>
+  </section>
+</main>
+<footer>Hecho con mucho amor, especialmente para ti, Graciela. <br>❄️ Que nuestro cariño siempre encuentre su lugar, como el mar y la orilla. ❄️</footer>
+<script>
+const ocean=document.getElementById('ocean');
+for(let i=0;i<34;i++){const s=document.createElement('span');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*75+'%';s.style.animationDelay=Math.random()*3+'s';ocean.appendChild(s)}
+for(let i=0;i<17;i++){const b=document.createElement('span');b.className='bubble';const size=6+Math.random()*17;b.style.width=size+'px';b.style.height=size+'px';b.style.left=Math.random()*100+'%';b.style.animationDuration=(9+Math.random()*12)+'s';b.style.animationDelay=(-Math.random()*18)+'s';ocean.appendChild(b)}
+document.getElementById('surpriseBtn').addEventListener('click',()=>{const note=document.getElementById('surprise');note.style.display='block';document.getElementById('surpriseBtn').textContent='Siempre, tú y yo 💙';note.scrollIntoView({behavior:'smooth',block:'nearest'})});
+</script>
+</body>
+</html>
